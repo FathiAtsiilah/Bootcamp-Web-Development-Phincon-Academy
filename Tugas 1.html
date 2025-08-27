@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Sigit - Desain Modular Responsif</title>
+  <style>
+    /* Root modular scale base and ratio */
+    :root {
+      --base-font-size: 1rem; /* 16px */
+      --scale-ratio: 1.25;
+
+      /* Modular scale font sizes */
+      --fs-0: calc(var(--base-font-size) / (var(--scale-ratio) * var(--scale-ratio))); /* smallest */
+      --fs-1: calc(var(--base-font-size) / var(--scale-ratio));
+      --fs-2: var(--base-font-size);
+      --fs-3: calc(var(--base-font-size) * var(--scale-ratio));
+      --fs-4: calc(var(--base-font-size) * var(--scale-ratio) * var(--scale-ratio));
+      --fs-5: calc(var(--base-font-size) * var(--scale-ratio) * var(--scale-ratio) * var(--scale-ratio));
+
+      /* Modular scale spacing */
+      --space-0: 0.25rem;
+      --space-1: 0.5rem;
+      --space-2: 1rem;
+      --space-3: 1.5rem;
+      --space-4: 2rem;
+      --space-5: 3rem;
+
+      /* Colors */
+      --color-dark-bg: #282c46;
+      --color-light-bg: #f3f4f6;
+      --color-main-text: #1f2937;
+      --color-sub-text: #4b5563;
+      --color-white: #fff;
+      --color-footer-text: #9ca3af;
+
+      /* Border radius */
+      --border-radius: 0.75rem;
+    }
+
+    /* Global styles */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      font-size: var(--fs-2);
+      background-color: var(--color-light-bg);
+      color: var(--color-main-text);
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: var(--color-dark-bg);
+      color: var(--color-white);
+      text-align: center;
+      padding: var(--space-4) var(--space-3);
+      flex-shrink: 0;
+    }
+
+    header h1 {
+      font-size: var(--fs-5);
+      margin: 0 0 var(--space-1);
+      font-weight: 900;
+      line-height: 1.1;
+    }
+
+    header p {
+      font-size: var(--fs-3);
+      font-weight: 400;
+      margin: 0;
+      color: var(--color-light-bg);
+    }
+
+    /* Main content container */
+    main {
+    flex-grow: 1;
+    max-width: 75rem;
+    background: var(--color-white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.1);
+    margin: 0 auto var(--space-5); /* Menghilangkan margin atas */
+    padding: var(--space-4) var(--space-5);
+}
+
+
+    /* Sections */
+    section + section {
+      margin-top: var(--space-4);
+    }
+
+    main h2 {
+      font-size: var(--fs-4);
+      margin: 0 0 var(--space-2);
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--color-dark-bg);
+    }
+
+    main h3 {
+      font-size: var(--fs-3);
+      margin: 0 0 var(--space-1);
+      font-weight: 700;
+      color: var(--color-main-text);
+      line-height: 1.2;
+    }
+
+    main p {
+      font-size: var(--fs-2);
+      color: var(--color-sub-text);
+      margin: 0 0 var(--space-1);
+      max-width: 75rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: var(--fs-0);
+      color: var(--color-footer-text);
+      padding-bottom: var(--space-3);
+      flex-shrink: 0;
+    }
+
+    /* Responsive font scaling */
+
+    @media (max-width: 600px) {
+      :root {
+        --base-font-size: 0.9rem;
+        --space-5: 2rem;
+      }
+
+      main {
+        margin: var(--space-4) var(--space-3);
+        padding: var(--space-3);
+      }
+    }
+
+    @media (min-width: 900px) {
+      :root {
+        --base-font-size: 1.125rem;
+        --space-5: 4rem;
+      }
+
+      main {
+        padding: var(--space-5) var(--space-5);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Halo, saya Fathi</h1>
+    <p>Web Developer &amp; Desainer UI</p>
+  </header>
+  <main>
+    <section>
+      <h2>Tentang Saya</h2>
+      <p>Saya adalah seorang pengembang web yang fokus pada tampilan yang bersih, konsisten, dan estetis.</p>
+      <p>Saya percaya bahwa desain yang baik dimulai dari skala yang proporsional.</p>
+    </section>
+    <section>
+      <h2>Proyek Terbaru</h2>
+      <article>
+        <h3>Aplikasi Todo List</h3>
+        <p>Aplikasi sederhana untuk mengatur kegiatan harian Anda dengan desain minimalis.</p>
+      </article>
+      <article>
+        <h3>Website Portfolio</h3>
+        <p>Contoh website portfolio responsif untuk menampilkan karya terbaik Anda.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025</p>
+  </footer>
+</body>
+</html>

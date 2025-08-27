@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posision</title>
+    <style>
+        .container {
+            position: relative;
+            border: 3px solid green;
+            margin: 10px;
+            padding: 5px 10px;
+            background-color: lightblue;
+            color: green;
+            height: 500px;
+        }
+
+        .contents {
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+            border: 2px dotted brown;
+        }
+
+        .absolute {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+
+        .WhatsApp {
+            position: fixed;
+            z-index: 1;
+            bottom: 10px;
+            right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="WhatsApp">
+         <a href="https://web.whatsapp.com/"></a>
+         <img class="WhatsApp" src="https://th.bing.com/th/id/R.18ba0e411b1586feb65e97d7deb45b5d?rik=OCbvCEPQbXn47g&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fwhatsapp-png-whatsapp-logo-png-1000.png&ehk=7BIVvksu2ccZPkUkoiU9T8Gx7a6xEIJ61o%2fGGN12nNM%3d&risl=&pid=ImgRaw&r=0" width="50" alt="WhatsApp Logo">
+    </div>
+    <div class="container">
+        <h1>Belajar CSS Dasar</h1>
+        <div class="contents">
+            <p>Belajar HTML itu sangat menyenangkan, apalagi di Phincon Academy</p>
+        </div>
+        <div class="contents absolute">
+            <p>Belajar CSS itu sangat menyenangkan, apalagi di Phincon Academy</p>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Belajar CSS Dasar</h1>
+        <div class="contents">
+            <p>Belajar HTML itu sangat menyenangkan, apalagi di Phincon Academy</p>
+        </div>
+        <div class="contents absolute">
+            <p>Belajar CSS itu sangat menyenangkan, apalagi di Phincon Academy</p>
+        </div>
+    </div>
+</body>
+</html>
